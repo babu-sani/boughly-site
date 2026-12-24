@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Boughly</title>
+<script>
+// Old links (stories, profiles) go to the front page. The github.io address
+// used for review has the repository name in front.
+var github = location.hostname.endsWith(".github.io");
+location.replace(github ? "/" + location.pathname.split("/")[1] + "/" : "/");
+</script>
+</head>
+<body>
+<p>This page is gone. <a href="https://boughly.com/">Go to boughly.com</a></p>
+</body>
+</html>
